@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Anil Yadav
 
-<!--
-**anil-yadav06/anil-yadav06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a final-year B.E. student in Artificial Intelligence and Data Science. I use SQL and Python to clean and explore data, and Power BI and Excel to turn the findings into reports. I’m looking for data analytics internships.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Telecom Customer Churn Analysis](https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis):** Used pandas, Matplotlib, and Seaborn to compare churn rates by contract type, payment method, and tenure.
+- **[Restaurant Data Analysis](https://github.com/anil-yadav06/Restaurant-Data-Analysis):** Analyzed restaurant listings, ratings, price bands, and delivery availability with Python. The notebook and charts are in the repository.
+- **[Recruit CRM Product Teardown](https://github.com/anil-yadav06/recruit-crm-product-teardown):** Mapped how recruiters share candidate shortlists and proposed ways to make client feedback easier to act on.
+
+**Tools:** MySQL · Python (pandas, Matplotlib, Seaborn) · Power BI · Excel
+
+[Connect on LinkedIn](https://www.linkedin.com/in/anil-yadav-b9b643293)
