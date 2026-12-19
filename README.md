@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
-  <img src="./assets/light.svg" alt="Anil Yadav | Data Analytics Portfolio. SQL, Python, Power BI, Excel and Git." width="1180">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anil-yadav06/anil-yadav06/48c1dfc255ffb83b10d890f976e5c45a3b12d856/assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anil-yadav06/anil-yadav06/48c1dfc255ffb83b10d890f976e5c45a3b12d856/assets/light.svg">
+  <img src="https://raw.githubusercontent.com/anil-yadav06/anil-yadav06/48c1dfc255ffb83b10d890f976e5c45a3b12d856/assets/light.svg" alt="Anil Yadav | Data Analytics Portfolio. SQL, Python, Power BI, Excel and Git." width="1180">
 </picture>
 
 # Hi, I’m Anil Yadav
