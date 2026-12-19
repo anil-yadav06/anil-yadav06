@@ -4,16 +4,24 @@
   <img src="https://raw.githubusercontent.com/anil-yadav06/anil-yadav06/48c1dfc255ffb83b10d890f976e5c45a3b12d856/assets/light.svg" alt="Anil Yadav | Data Analytics Portfolio. SQL, Python, Power BI, Excel and Git." width="1180">
 </picture>
 
-# Hi, I’m Anil Yadav
+## About me
 
-I’m a final-year B.E. student in Artificial Intelligence and Data Science. I use SQL and Python to clean and explore data, and Power BI and Excel to turn the findings into reports. I’m looking for data analytics internships.
+I’m Anil Yadav, a final-year B.E. student in **Artificial Intelligence & Data Science** at Datta Meghe College of Engineering. I completed a Data Analysis internship at **Cognifyz IT Solutions** and am looking for **data analytics and BI internships**.
 
 ## Featured projects
 
-- **[Telecom Customer Churn Analysis](https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis):** Used pandas, Matplotlib, and Seaborn to compare churn rates by contract type, payment method, and tenure.
-- **[Restaurant Data Analysis](https://github.com/anil-yadav06/Restaurant-Data-Analysis):** Analyzed restaurant listings, ratings, price bands, and delivery availability with Python. The notebook and charts are in the repository.
-- **[Recruit CRM Product Teardown](https://github.com/anil-yadav06/recruit-crm-product-teardown):** Mapped how recruiters share candidate shortlists and proposed ways to make client feedback easier to act on.
+| Project | What I found or built |
+| --- | --- |
+| **[Telecom Customer Churn](https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis)** · Python | Analyzed **7,043 customers**. Churn was **47.4%** at 0–12 months versus **9.5%** at 49–72 months. [See the tenure chart](https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis/blob/main/images/tenure_group_churn.png). |
+| **[Restaurant Data Analysis](https://github.com/anil-yadav06/Restaurant-Data-Analysis)** · Python | Analyzed **9,551 listings across 15 countries**. The delivery and rating comparison changed when I looked at India separately, so I reported both results. [Open the notebook](https://github.com/anil-yadav06/Restaurant-Data-Analysis/blob/main/Restaurant_Data_Analysis.ipynb). |
+| **[Recruit CRM Product Teardown](https://github.com/anil-yadav06/recruit-crm-product-teardown)** · Product analytics | Mapped the shortlist-sharing workflow and proposed an automatic warning when recruiters skip the manual preview and the client would see an incomplete shortlist. |
 
-**Tools:** MySQL · Python (pandas, Matplotlib, Seaborn) · Power BI · Excel
+## Skills
 
-[Connect on LinkedIn](https://www.linkedin.com/in/anil-yadav-b9b643293)
+- **SQL & MySQL:** Joins, CTEs, window functions, and reporting queries
+- **Python:** pandas, NumPy, Matplotlib, and Seaborn for data cleaning and exploratory analysis
+- **Power BI & Excel:** Power Query, DAX, pivot tables, and dashboards
+
+## Let’s connect
+
+[LinkedIn](https://www.linkedin.com/in/anil-yadav-b9b643293)
