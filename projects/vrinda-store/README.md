@@ -2,7 +2,7 @@
 
 An Excel portfolio project that compares order activity, fulfillment, and sales across months and channels. The original Excel analysis used PivotTables, PivotCharts, and slicers. The screenshot shows the original Excel dashboard. The downloadable workbook contains **aggregate data only** and does not include the slicers shown below.
 
-![Vrinda Store 2022 Excel dashboard with order and sales KPIs, filters, and charts by month, gender, state, channel, and status](vrinda-store-dashboard.png)
+![Vrinda Store 2022 Excel dashboard with order and sales KPIs, filters, and charts by month, gender, state, channel, and status](vrinda-store-excel-dashboard-2022.png)
 
 ## Key findings
 
