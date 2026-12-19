@@ -1,8 +1,8 @@
 # Vrinda Store Retail Analysis | 2022
 
-An Excel portfolio project that compares order activity, fulfillment, and sales across months and channels. The original Excel analysis used PivotTables, PivotCharts, and slicers. The preview and workbook here use **aggregate data only**.
+An Excel portfolio project that compares order activity, fulfillment, and sales across months and channels. The original Excel analysis used PivotTables, PivotCharts, and slicers. The screenshot shows the original Excel dashboard. The downloadable workbook contains **aggregate data only** and does not include the slicers shown below.
 
-![Vrinda Store 2022 dashboard preview with distinct orders, delivered sales, total order value, a line chart by month, and order-line share by channel](vrinda-store-dashboard.png)
+![Vrinda Store 2022 Excel dashboard with order and sales KPIs, filters, and charts by month, gender, state, channel, and status](vrinda-store-dashboard.png)
 
 ## Key findings
 
