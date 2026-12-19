@@ -14,7 +14,7 @@ A Power BI portfolio project using a **practice e-commerce dataset**. The dashbo
 | Average order value | 6.16K |
 
 - **August was the highest-revenue month** at about **0.64M**. June was the lowest at about **0.40M**.
-- **Phone** ranked first in the product table, with **837,621** in revenue.
+- **Phone** ranked first in the product table, with **837,621** in revenue. The table’s **3,750,146** total is the subtotal for the five products shown, not the full dashboard revenue.
 - **Chennai** led the cities shown, at about **1.4M**. Category revenue was relatively balanced, with each category contributing roughly a third of the total.
 
 ## How I built it
@@ -25,7 +25,9 @@ A Power BI portfolio project using a **practice e-commerce dataset**. The dashbo
 
 ## Download the Power BI report
 
-[Download clipkart.pbix](https://github.com/anil-yadav06/anil-yadav06/raw/refs/heads/main/projects/clipkart/clipkart.pbix) and open it in **Power BI Desktop** to explore the report, measures, and practice data. If you want to refresh the report and Power BI asks for a source path, point it to your local copy of the source data.
+[Download clipkart.pbix](https://raw.githubusercontent.com/anil-yadav06/anil-yadav06/main/projects/clipkart/clipkart.pbix) and select **File → Open** in Power BI Desktop. You can explore the report and measures using the imported practice data already in the file; you do not need to refresh it to view the report.
+
+The original source CSV is not included. If you already have it and want to refresh the data, update the report’s source path to your local copy first.
 
 Figures are from the practice dataset; amounts are shown without an assumed currency.
 
