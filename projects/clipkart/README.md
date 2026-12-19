@@ -23,6 +23,10 @@ A Power BI portfolio project using a **practice e-commerce dataset**. The dashbo
 - Used **DAX** for KPI calculations, including average order value.
 - Grouped order dates by month to show the 2024 revenue trend and sorted the product table by revenue.
 
-This page shares a dashboard screenshot, not the editable Power BI file or the underlying data. Figures are from the practice dataset; amounts are shown without an assumed currency.
+## Download the Power BI report
+
+[Download clipkart.pbix](https://github.com/anil-yadav06/anil-yadav06/raw/refs/heads/main/projects/clipkart/clipkart.pbix) and open it in **Power BI Desktop** to explore the report, measures, and practice data. If you want to refresh the report and Power BI asks for a source path, point it to your local copy of the source data.
+
+Figures are from the practice dataset; amounts are shown without an assumed currency.
 
 [Back to my GitHub portfolio](https://github.com/anil-yadav06)
