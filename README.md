@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
+  <img src="./assets/light.svg" alt="Anil Yadav | Data Analytics Portfolio. SQL, Python, Power BI, Excel and Git." width="1180">
+</picture>
+
 # Hi, I’m Anil Yadav
 
 I’m a final-year B.E. student in Artificial Intelligence and Data Science. I use SQL and Python to clean and explore data, and Power BI and Excel to turn the findings into reports. I’m looking for data analytics internships.
