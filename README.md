@@ -12,10 +12,10 @@ I’m Anil Yadav, a final-year B.E. student in **Artificial Intelligence & Data 
 
 | Project | What I found or built |
 | --- | --- |
+| **[ClipKart Sales Dashboard](https://github.com/anil-yadav06/anil-yadav06/tree/main/projects/clipkart)** · Power BI | Built a 2024 dashboard for **1,000 practice orders**. It tracks sales KPIs, monthly revenue, and the top products and cities. [View dashboard](https://github.com/anil-yadav06/anil-yadav06/blob/main/projects/clipkart/clipkart-dashboard.png). |
 | **[Telecom Customer Churn](https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis)** · Python | Analyzed **7,043 customers**. Churn was **47.4%** at 0–12 months versus **9.5%** at 49–72 months. [See the tenure chart](https://github.com/anil-yadav06/Telecom-Customer-Churn-Analysis/blob/main/images/tenure_group_churn.png). |
-| **[ClipKart Sales Dashboard](https://github.com/anil-yadav06/anil-yadav06/tree/main/projects/clipkart)** · Power BI | Built a 2024 dashboard for **1,000 practice orders**. It tracks sales KPIs, monthly revenue, and the top products and cities. |
 | **[Restaurant Data Analysis](https://github.com/anil-yadav06/Restaurant-Data-Analysis)** · Python | Analyzed **9,551 listings across 15 countries**. The delivery and rating comparison changed when I looked at India separately, so I reported both results. [Open the notebook](https://github.com/anil-yadav06/Restaurant-Data-Analysis/blob/main/Restaurant_Data_Analysis.ipynb). |
-| **[Vrinda Store Retail Analysis](https://github.com/anil-yadav06/anil-yadav06/tree/main/projects/vrinda-store)** · Excel | Analyzed **28,471 distinct orders** and separated **₹1.97 crore in delivered sales** from total order value. |
+| **[Vrinda Store Retail Analysis](https://github.com/anil-yadav06/anil-yadav06/tree/main/projects/vrinda-store)** · Excel | Analyzed **28,471 distinct orders** and separated **₹1.97 crore in delivered sales** from total order value. [View dashboard](https://github.com/anil-yadav06/anil-yadav06/blob/main/projects/vrinda-store/vrinda-store-excel-dashboard-2022.png). |
 | **[Employee Attrition Analysis](https://github.com/anil-yadav06/employee-attrition-analysis)** · Python, MySQL & Excel | Cleaned and loaded employee data into MySQL, compared attrition by location and job level, and visualized the results in Excel. |
 
 ## Skills
